@@ -1,5 +1,3 @@
-# RotorHazard Documentation
-
 ## Timing Guides
 * [User Guide](User%20Guide.md)
 * [Calibration Guide](Tuning%20Parameters.md)
